@@ -1,0 +1,14 @@
+{
+  "name": "dicebear/php-core",
+  "description": "PHP replica (core MVP) of DiceBear avatar generation",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "DiceBear\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  }
+}
